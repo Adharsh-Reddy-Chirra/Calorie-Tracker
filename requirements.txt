@@ -1,0 +1,6 @@
+--extra-index-url https://pytorch.org
+streamlit
+transformers
+torch
+pillow
+pandas
