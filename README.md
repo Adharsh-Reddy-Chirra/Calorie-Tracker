@@ -1,4 +1,5 @@
 # Calorie Tracker
+**Live App:** https://snap-the-food.streamlit.app/
 
 I built this app because I wanted a quick, free way to check calories and macros from meal photos without paying for API credits or creating yet another account. You just upload a picture of your plate (or snap one with your phone camera), confirm the foods it picks up, tweak the gram sliders, and get your totals right away.
 
